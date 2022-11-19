@@ -56,11 +56,14 @@ Intentaremos conectarnos a nuestra instancia con el nombre de usuario "ubuntu" q
 
 ![image](https://user-images.githubusercontent.com/39963559/202842828-538ef1ef-7c1c-4fb9-bc2b-ad4caff6990a.png)
 
-Instalamos las dependencias necesarias para correr archivos C, tales como "gcc", para eso utilizaremos 2 comandos:
+Instalamos las dependencias necesarias para correr archivos C (gcc). Para eso utilizaremos 2 comandos:
 - `sudo apt update`
 - `sudo apt install build-essensial`
 
 ![image](https://user-images.githubusercontent.com/39963559/202843507-692a94e4-25e1-407d-9b91-d98e1ceb6b35.png)
+
+En este punto estamos listos para probar nuestros códigos realizados en C a lo largo del semestre en la siguiente sección.
+
 
 # Probando actividades del semestre en máquina virtual.
 
