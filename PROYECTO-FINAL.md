@@ -50,7 +50,7 @@ Terminamos de crear la instancia y podremos ver el dashboard
 ![image](https://user-images.githubusercontent.com/39963559/202842694-04b638a8-39a7-4c91-baed-1b56e51a285e.png)
 
 
-## 4.- Conectarnos al servidor
+## 5.- Conectarnos al servidor
 
 Intentaremos conectarnos a nuestra instancia con el nombre de usuario "ubuntu" que viene por default via PuTTY utilizando nuestra IP Pública: 3.129.204.103, en el puerto 22 (porque es SSH) y cargando nuestra Key Pair.
 
