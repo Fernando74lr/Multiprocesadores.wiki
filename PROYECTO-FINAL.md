@@ -56,3 +56,23 @@ Intentaremos conectarnos a nuestra instancia con el nombre de usuario "ubuntu" q
 
 ![image](https://user-images.githubusercontent.com/39963559/202842828-538ef1ef-7c1c-4fb9-bc2b-ad4caff6990a.png)
 
+Instalamos las dependencias necesarias para correr archivos C, tales como "gcc", para eso utilizaremos 2 comandos:
+- `sudo apt update`
+- `sudo apt install build-essensial`
+
+![image](https://user-images.githubusercontent.com/39963559/202843507-692a94e4-25e1-407d-9b91-d98e1ceb6b35.png)
+
+# Probando actividades del semestre en máquina virtual.
+
+## Clonar nuestro repositorio.
+
+- Primero verificamos que tenemos "git" instalado con `git --version` y observamos que tenemos la versión 2.25.1.
+- Procedemos a clonar este repositorio.
+- Nos movemos al repositorio que acabamos de clonar y simplemente hacemos `cat README.md` para leer el archivo principal de lectura del repositorio.
+
+![image](https://user-images.githubusercontent.com/39963559/202843230-c304deb2-bbd6-4325-98bf-1561ae07233b.png)
+
+### Actividad 1.1.
+
+![image](https://user-images.githubusercontent.com/39963559/202843651-11db7bc5-9d0f-4e67-8cac-85f868e19e41.png)
+
