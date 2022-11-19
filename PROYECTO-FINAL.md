@@ -33,28 +33,26 @@ Guardamos en un lugar seguro nuestra Key Pair generada.
 
 ![image](https://user-images.githubusercontent.com/39963559/202840762-c8b35fd2-730a-41d1-9051-be83d67cf4a4.png)
 
-Configuramos la red
+Configuramos la red en donde creamos un grupo de seguridad con la IP **187.189.33.68** el cual permite el tráfico
+- SSH
+- HTTP
+- HTTPS
+
+![image](https://user-images.githubusercontent.com/39963559/202841169-5e12a344-e80f-416b-ba2a-5d4af79e6971.png)
+
+Configuramos nuestro almacenamiento con 10 GiB en el volumen raíz.
+
+![image](https://user-images.githubusercontent.com/39963559/202841400-44df216f-af78-4b3e-9718-5edd28a50929.png)
+
+Terminamos de crear la instancia y podremos ver el dashboard
+
+![image](https://user-images.githubusercontent.com/39963559/202841438-312ef3be-597d-434a-9fc3-033f1255db08.png)
+![image](https://user-images.githubusercontent.com/39963559/202842694-04b638a8-39a7-4c91-baed-1b56e51a285e.png)
 
 
+## 4.- Conectarnos al servidor
 
-______
+Intentaremos conectarnos a nuestra instancia con el nombre de usuario "ubuntu" que viene por default via PuTTY utilizando nuestra IP Pública: 3.129.204.103, en el puerto 22 (porque es SSH) y cargando nuestra Key Pair.
 
-## 1.- Selección de servicios.
+![image](https://user-images.githubusercontent.com/39963559/202842828-538ef1ef-7c1c-4fb9-bc2b-ad4caff6990a.png)
 
-Comenzamos dirigiéndonos a la página oficial de Ionos donde observamos diferentes precios dependiendo la configuración que queramos tener.
-
-A continuación dejo el link al sitio: [Servidores Ionos](https://www.ionos.mx/servidores/vps?nc=1668838680967)
-
-![image](https://user-images.githubusercontent.com/39963559/202837956-05a85288-7e5e-40c2-9174-c10bce93467e.png)
-
-Ahora elegimos un paquete. En este caso yo elegí un servidor con las siguientes características:
-
-![image](https://user-images.githubusercontent.com/39963559/202838269-2f03cda9-79d2-4abc-b2a6-9f644ed5a584.png)
-
-## 2.- Configuración.
-
-Elegí el sistema operativo Linux con distribución Ubuntu 20.04 con su centro de datos ubicado en Estados Unidos porque es lo más cerca que tenemos de entre las opciones y en este caso no utilizaremos Backups en la nube.
-
-![image](https://user-images.githubusercontent.com/39963559/202838947-476540a9-5095-4dae-ac17-a4ace3d94a31.png)
-
-![image](https://user-images.githubusercontent.com/39963559/202839098-daa51ce8-52e6-4e3a-a136-ea9aa3786222.png)
