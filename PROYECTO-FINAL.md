@@ -134,7 +134,7 @@ Corrida | #3 | #6 | #9 | #12 | #15 | #18
 
 Observamos en las gráficas que el comportamiento es muy aleatorio. Nunca sabremos cuál es el thread que nos va a tocar para atender nuestra operación ya que es la computadora la que nos asignará el thread disponible al momento.
 
-# Actividad 1.4
+## Actividad 1.4
 
 ### Desarrollo
 
