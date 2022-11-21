@@ -86,25 +86,50 @@ Almacenamiento | 10 Gb | 512 Gb
 
 ## Actividad 1.3.
 
+### Desarrollo
+
 Para esta actividad realizamos el siguiente procedimiento para los diferentes números de threads que se van a ejecutar: 3, 6, 9, 12, 15  18.
 
-### Paso 1.- Modificar el archivo.
+**Paso 1.-** Modificar el archivo.
 
 Utilizando el comando `nano FILE_NAME` podemos acceder al archivo y editarlo. En este caso solo modificaremos el número de threads definidos en la primera parte del código como se muestra en la siguiente imagen.
 
 ![image](https://user-images.githubusercontent.com/39963559/203119712-a1ce7d08-bc6f-4ad2-8805-e93b5720336e.png)
 
-### Paso 2.- Probar código.
+**Paso 2.-** Probar código.
 
 Compilar y ejecutar el código utilizando el comando `gcc -fopenmp FILE_NAME`
 
 ![image](https://user-images.githubusercontent.com/39963559/203120004-82458d43-b84e-4cf8-b06b-de6a713eee99.png)
 
+### Resultados
+
 Se realizó este procedimiento por cada thread a probar y se obtuvieron los siguientes resultados mostrados en tabla seguido de sus gráficas.
+
+**Tabla de las corridas por cada prueba con diferente número de threads**
 
 Corrida | #3 | #6 | #9 | #12 | #15 | #18
 -- | -- | -- | -- | -- | -- | --
-1 | -- | -- | -- | -- | -- | --
-2 | -- | -- | -- | -- | -- | --
-2 | -- | -- | -- | -- | -- | --
-2 | -- | -- | -- | -- | -- | --
+1 | 0 | 1 | 1 | 2 | 1 | 1
+2 | 2 | 2 | 3 | 11 | 2 | 0
+3 | 1 | 0 | 4 | 1 | 5 | 5
+4 | 2 | 3 | 6 | 3 | 7 | 7
+5 | 1 | 4 | 2 | 4 | 9 | 9
+6 | 0 | 5 | 7 | 6 | 0 | 11
+7 | 0 | 1 | 5 | 8 | 11 | 13
+8 | 2 | 0 | 8 | 10 | 12 | 15
+9 | 1 | 2 | 0 | 7 | 3 | 2
+10 | 0 | 4 | 1 | 5 | 4 | 4
+11 | 2 | 3 | 0 | 9 | 6 | 8
+12 | 1 | 5 | 2 | 0 | 8 | 12
+13 | 0 | 1 | 5 | 1 | 10 | 16
+14 | 1 | 0 | 6 | 2 | 13 | 6
+15 | 2 | 2 | 7 | 4 | 14 | 14
+
+**Gráficas de las corrridas de la máquina virtual en comparación con mi laptop.**
+
+![image](https://user-images.githubusercontent.com/39963559/203132637-bbbd839c-25a2-4e04-b675-b6637e0db736.png)
+
+### Conclusiones
+
+Observamos en las gráficas que el comportamiento es muy aleatorio. Nunca sabremos cuál es el thread que nos va a tocar para atender nuestra operación ya que es la computadora la que nos asignará el thread disponible al momento.
