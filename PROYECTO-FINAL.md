@@ -172,7 +172,7 @@ Threads | Mi lap | VM
 
 ![image](https://user-images.githubusercontent.com/39963559/203143982-c1038d9d-696d-4c19-a257-243728b695aa.png)
 
-Por objetivos de demotración hice las ejecuciones con las mismas condiciones, pero decidí hacer más pruebas con la VM para observar cuántos pasos se necesitan para lograr mínimo 1 segundo con 10 threads y el número que obtuve es muy grande.
+Por objetivos de demotración hice las ejecuciones con las mismas condiciones, pero decidí hacer más pruebas con la VM para observar cuánto puede soportar sin tardarse tanto.
 
 Con **250 millones y 10 threads**, el cálculo del área bajo la curva lo realizó en _1.143881 segundos_.
 
@@ -192,3 +192,43 @@ Con **500 millones y 20 threads**, el cálculo del área bajo la curva lo realiz
 
 ### Conclusiones
  Podemos observar que el sistema operativo de Linux tiene un mucho mejor rendimiento para la ejecución de los códigos utilizando threads incluso con menores capacidades que un sistema operativo con Windows. Los tiempos comparados son ridículamente grandes ya que en mi laptop costó más tiempo y recursos. Estas diferencias están relacionadas a la velocidad del procesador y memoria RAM, en este caso es más rápida la VM en comparación con mi laptop.
+
+## Actividad 1.5
+
+### Desarrollo
+Se utilizaron los parámetros de **6 threads** y un número de pasos límite de **2, 500, 000** el cual se utilizó en las pruebas pasadas.
+
+**Memoria Caché**
+
+Objetivo | Mi lap | VM
+-- | -- | --
+Tiempo (s) caché | 0.02100 | 0.001123
+
+**Memoria RAM (1)**
+
+Velocidad de lecto-escritura de la memoria RAM de su equipo mediante threads en comparación con la caché.
+
+Objetivo | Mi lap | VM
+-- | -- | --
+Tiempo (s) caché | 0.0342 | 0.007823
+
+**Disco Duro (2)**
+
+Velocidad de lecto-escritura del disco duro de su equipo mediante threads en comparación con la caché.
+
+Objetivo | Mi lap | VM
+-- | -- | --
+Tiempo (s) caché | 0.5352 | 0.04224
+
+**Operaciones matemáticas (3)**
+
+Operación| Mi lap | VM
+-- | -- | --
+Suma | 11.394 | 0.027572
+Suma | 11.394 | 0.027572
+
+### Resultados
+
+
+### Conclusiones
+
