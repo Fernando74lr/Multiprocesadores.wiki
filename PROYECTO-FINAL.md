@@ -204,7 +204,7 @@ Objetivo | Mi lap | VM
 -- | -- | --
 Tiempo (s) caché | 0.02100 | 0.001123
 
-**Memoria RAM (1)**
+**(1) Memoria RAM**
 
 Velocidad de lecto-escritura de la memoria RAM de su equipo mediante threads en comparación con la caché.
 
@@ -212,7 +212,7 @@ Objetivo | Mi lap | VM
 -- | -- | --
 Tiempo (s) caché | 0.0342 | 0.007823
 
-**Disco Duro (2)**
+**(2) Disco Duro**
 
 Velocidad de lecto-escritura del disco duro de su equipo mediante threads en comparación con la caché.
 
@@ -220,12 +220,24 @@ Objetivo | Mi lap | VM
 -- | -- | --
 Tiempo (s) caché | 0.5352 | 0.04224
 
-**Operaciones matemáticas (3)**
+**(3) Operaciones matemáticas**
 
 Operación| Mi lap | VM
 -- | -- | --
-Suma | 11.394 | 0.027572
-Suma | 11.394 | 0.027572
+Suma | 0.0880 | 0.028900
+Exponencial | 0.2560 | 0.056110
+Potencia | 0.3270 | 0.029244
+Seno | 0.2230 | 0.032533
+Coseno | 0.1960 | 0.023351
+SQRT | 0.1300 | 0.021237
+Cosh| 0.7660 | 0.022164
+Sinh | 0.8070 | 0.015394
+
+![image](https://user-images.githubusercontent.com/39963559/203154142-111da94e-953c-4f4a-8108-52b4fee6a45b.png)
+
+![image](https://user-images.githubusercontent.com/39963559/203154192-0292aa21-2ed0-4546-95e5-4151537d65ea.png)
+
+Como podemos observar, en mi laptop la operación más complidada es la de SINH, pero para la VM fue la que menos le costó y el exponencial fue el que tomó más tiempo, aunque este no es significativo ya que ninguna operación supera los 0.0035 segundos. Una vez más la VM fue mucho más rápida para realizar las operaciones que mi laptop.
 
 ### Resultados
 
