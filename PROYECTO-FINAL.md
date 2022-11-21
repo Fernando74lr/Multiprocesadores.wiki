@@ -20,8 +20,8 @@ Seleccionamos:
 - Sistema operativo Ubuntu 20.04
 - SSD
 - Arquitectura de 64 bits.
-- 1 vCPU
-- 2 GiB Memory
+- 2 vCPU
+- 4 GiB Memory
 
 ![image](https://user-images.githubusercontent.com/39963559/202840297-6ad89b12-e9b8-4a8c-82c4-5017e7b6209c.png)
 
@@ -47,18 +47,18 @@ Configuramos nuestro almacenamiento con 10 GiB en el volumen raíz.
 Terminamos de crear la instancia y podremos ver el dashboard
 
 ![image](https://user-images.githubusercontent.com/39963559/202841438-312ef3be-597d-434a-9fc3-033f1255db08.png)
-![image](https://user-images.githubusercontent.com/39963559/202842694-04b638a8-39a7-4c91-baed-1b56e51a285e.png)
+![image](https://user-images.githubusercontent.com/39963559/203127249-967172a2-4e88-4ba2-94d0-25863fa17223.png)
 
 
 ## 5.- Conectarnos al servidor
 
-Intentaremos conectarnos a nuestra instancia con el nombre de usuario "ubuntu" que viene por default via PuTTY utilizando nuestra IP Pública: 3.129.204.103, en el puerto 22 (porque es SSH) y cargando nuestra Key Pair.
+Intentaremos conectarnos a nuestra instancia con el nombre de usuario "ubuntu" que viene por default via PuTTY utilizando nuestra IP Pública: 18.188.57.216, en el puerto 22 (porque es SSH) y cargando nuestra Key Pair.
 
-![image](https://user-images.githubusercontent.com/39963559/202842828-538ef1ef-7c1c-4fb9-bc2b-ad4caff6990a.png)
+![image](https://user-images.githubusercontent.com/39963559/203127381-e39d22ce-df7a-42ea-98a9-a47fcf0aa8d2.png)
 
 Instalamos las dependencias necesarias para correr archivos C (gcc). Para eso utilizaremos 2 comandos:
 - `sudo apt update`
-- `sudo apt install build-essensial`
+- `sudo apt install build-essential`
 
 ![image](https://user-images.githubusercontent.com/39963559/202843507-692a94e4-25e1-407d-9b91-d98e1ceb6b35.png)
 
@@ -70,7 +70,7 @@ Características | AWS VM | Mi Laptop
 -- | -- | --
 OS | Linux: Ubuntu 20.04 LTS | Windows 11 Home
 Procesador | Intel(R) Xeon(R) CPU E5-2686 v4 @ 2.30GHz | AMD Ryzen 7 3700U with Radeon Vega Mobile Gfx 2.30 GHz
-Núcleos | 1 | 4
+Núcleos | 2 | 4
 Memoria RAM | 4.00 Gb | 8.00 Gb
 Almacenamiento | 10 Gb | 512 Gb
 
@@ -102,4 +102,9 @@ Compilar y ejecutar el código utilizando el comando `gcc -fopenmp FILE_NAME`
 
 Se realizó este procedimiento por cada thread a probar y se obtuvieron los siguientes resultados mostrados en tabla seguido de sus gráficas.
 
-
+Corrida | #3 | #6 | #9 | #12 | #15 | #18
+-- | -- | -- | -- | -- | -- | --
+1 | -- | -- | -- | -- | -- | --
+2 | -- | -- | -- | -- | -- | --
+2 | -- | -- | -- | -- | -- | --
+2 | -- | -- | -- | -- | -- | --
