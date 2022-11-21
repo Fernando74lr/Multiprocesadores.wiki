@@ -198,6 +198,9 @@ Con **500 millones y 20 threads**, el cálculo del área bajo la curva lo realiz
 ### Desarrollo
 Se utilizaron los parámetros de **6 threads** y un número de pasos límite de **2, 500, 000** el cual se utilizó en las pruebas pasadas.
 
+### Resultados
+
+
 **Memoria Caché**
 
 Objetivo | Mi lap | VM
@@ -237,10 +240,5 @@ Sinh | 0.8070 | 0.015394
 
 ![image](https://user-images.githubusercontent.com/39963559/203154192-0292aa21-2ed0-4546-95e5-4151537d65ea.png)
 
-Como podemos observar, en mi laptop la operación más complidada es la de SINH, pero para la VM fue la que menos le costó y el exponencial fue el que tomó más tiempo, aunque este no es significativo ya que ninguna operación supera los 0.0035 segundos. Una vez más la VM fue mucho más rápida para realizar las operaciones que mi laptop.
-
-### Resultados
-
-
 ### Conclusiones
-
+Como podemos observar, en mi laptop la operación más complidada es la de SINH, pero para la VM fue la que menos le costó y el exponencial fue el que tomó más tiempo, aunque este no es significativo ya que ninguna operación supera los 0.0035 segundos. Una vez más la VM fue mucho más rápida para realizar las operaciones que mi laptop.
