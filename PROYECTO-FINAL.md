@@ -64,10 +64,17 @@ Instalamos las dependencias necesarias para correr archivos C (gcc). Para eso ut
 
 En este punto estamos listos para probar nuestros códigos realizados en C a lo largo del semestre en la siguiente sección.
 
+# Características de la máquina virtual y mi laptop.
 
-# Probando actividades del semestre en máquina virtual.
+Características | AWS VM | Mi Laptop
+-- | -- | --
+OS | Linux: Ubuntu 20.04 LTS | Windows 11 Home
+Procesador | Intel(R) Xeon(R) CPU E5-2686 v4 @ 2.30GHz | AMD Ryzen 7 3700U with Radeon Vega Mobile Gfx 2.30 GHz
+Núcleos | 1 | 4
+Memoria RAM | 4.00 Gb | 8.00 Gb
+Almacenamiento | 10 Gb | 512 Gb
 
-## Clonar nuestro repositorio.
+# Clonar nuestro repositorio en VM.
 
 - Primero verificamos que tenemos "git" instalado con `git --version` y observamos que tenemos la versión 2.25.1.
 - Procedemos a clonar este repositorio.
@@ -75,7 +82,24 @@ En este punto estamos listos para probar nuestros códigos realizados en C a lo 
 
 ![image](https://user-images.githubusercontent.com/39963559/202843230-c304deb2-bbd6-4325-98bf-1561ae07233b.png)
 
-### Actividad 1.1.
+# Actividades
 
-![image](https://user-images.githubusercontent.com/39963559/202843651-11db7bc5-9d0f-4e67-8cac-85f868e19e41.png)
+## Actividad 1.3.
+
+Para esta actividad realizamos el siguiente procedimiento para los diferentes números de threads que se van a ejecutar: 3, 6, 9, 12, 15  18.
+
+### Paso 1.- Modificar el archivo.
+
+Utilizando el comando `nano FILE_NAME` podemos acceder al archivo y editarlo. En este caso solo modificaremos el número de threads definidos en la primera parte del código como se muestra en la siguiente imagen.
+
+![image](https://user-images.githubusercontent.com/39963559/203119712-a1ce7d08-bc6f-4ad2-8805-e93b5720336e.png)
+
+### Paso 2.- Probar código.
+
+Compilar y ejecutar el código utilizando el comando `gcc -fopenmp FILE_NAME`
+
+![image](https://user-images.githubusercontent.com/39963559/203120004-82458d43-b84e-4cf8-b06b-de6a713eee99.png)
+
+Se realizó este procedimiento por cada thread a probar y se obtuvieron los siguientes resultados mostrados en tabla seguido de sus gráficas.
+
 
