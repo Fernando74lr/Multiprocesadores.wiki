@@ -133,3 +133,62 @@ Corrida | #3 | #6 | #9 | #12 | #15 | #18
 ### Conclusiones
 
 Observamos en las gráficas que el comportamiento es muy aleatorio. Nunca sabremos cuál es el thread que nos va a tocar para atender nuestra operación ya que es la computadora la que nos asignará el thread disponible al momento.
+
+# Actividad 1.4
+
+### Desarrollo
+
+**Paso 1.-** Modificar el archivo.
+
+Utilizando el comando `nano FILE_NAME` podemos acceder al archivo y editarlo. En este caso solo modificaremos el número de threads definidos en la primera parte del código como se muestra en la siguiente imagen.
+
+![image](https://user-images.githubusercontent.com/39963559/203135926-7bb35ced-bf67-498d-83f3-70b44b799c58.png)
+
+**Paso 2.-** Probar código.
+
+Compilar y ejecutar el código utilizando el comando `gcc -fopenmp FILE_NAME`
+
+![image](https://user-images.githubusercontent.com/39963559/203135662-762c1c4a-a452-4d0b-abae-817fc1394a17.png)
+
+Vamos a repetir este procedimiento 11 veces para obtener nuestra tabla de tiempos y posterior a eso obtener una gráfica comparando con los tiempos de mi laptop.
+
+### Resultados
+
+Obtuve los siguientes tiempos para mi laptop y la VM para las condiciones con los mismos threads y número de pasos de 2,500,000. En este caso observé que para ese número de pasos a la VM no le costó practicamente nada de tiempo hacerlo. De hecho es ridículamente superior en tiempos de ejecución contra el procesamiento de mi laptop.
+
+Threads | Mi lap | VM
+-- | -- | --
+10 | 11.394 | 0.027572
+20 | 8.564 | 0.014345
+40 | 5.337 | 0.014749
+60 | 4.379 | 0.015587
+80 | 4.155 | 0.015235
+100 | 4.014 | 0.016689
+120 | 3.787 | 0.017324
+140 | 3.944 | 0.017831
+160 | 4.321 | 0.018966
+180 | 4.004 | 0.020663
+200 | 4.167 | 0.021044
+
+![image](https://user-images.githubusercontent.com/39963559/203143982-c1038d9d-696d-4c19-a257-243728b695aa.png)
+
+Por objetivos de demotración hice las ejecuciones con las mismas condiciones, pero decidí hacer más pruebas con la VM para observar cuántos pasos se necesitan para lograr mínimo 1 segundo con 10 threads y el número que obtuve es muy grande.
+
+Con **250 millones y 10 threads**, el cálculo del área bajo la curva lo realizó en _1.143881 segundos_.
+
+![image](https://user-images.githubusercontent.com/39963559/203145192-31dd145d-4dea-44d0-9404-6b38ee9ca7d4.png)
+
+Con **300 millones y 10 threads**, el cálculo del área bajo la curva lo realizó en _2.975720 segundos_.
+
+![image](https://user-images.githubusercontent.com/39963559/203145469-688c19bf-05f5-4a6a-bbf7-5f7bd9d07638.png)
+
+Con **400 millones y 20 threads**, el cálculo del área bajo la curva lo realizó en _2.418237 segundos_.
+
+![image](https://user-images.githubusercontent.com/39963559/203145781-01b0072f-bcd7-4aa5-b9a3-22e7f0d78379.png)
+
+Con **500 millones y 20 threads**, el cálculo del área bajo la curva lo realizó en _2.722204 segundos_.
+
+![image](https://user-images.githubusercontent.com/39963559/203145917-5464264a-dd69-4f9d-ab00-ead0802ff9c1.png)
+
+### Conclusiones
+ Podemos observar que el sistema operativo de Linux tiene un mucho mejor rendimiento para la ejecución de los códigos utilizando threads incluso con menores capacidades que un sistema operativo con Windows. Los tiempos comparados son ridículamente grandes ya que en mi laptop costó más tiempo y recursos. Estas diferencias están relacionadas a la velocidad del procesador y memoria RAM, en este caso es más rápida la VM en comparación con mi laptop.
