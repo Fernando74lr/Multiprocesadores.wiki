@@ -200,7 +200,6 @@ Se utilizaron los parámetros de **6 threads** y un número de pasos límite de 
 
 ### Resultados
 
-
 **Memoria Caché**
 
 Objetivo | Mi lap | VM
@@ -242,3 +241,73 @@ Sinh | 0.8070 | 0.015394
 
 ### Conclusiones
 Como podemos observar, en mi laptop la operación más complidada es la de SINH, pero para la VM fue la que menos le costó y el exponencial fue el que tomó más tiempo, aunque este no es significativo ya que ninguna operación supera los 0.0035 segundos. Una vez más la VM fue mucho más rápida para realizar las operaciones que mi laptop.
+
+## Actividad 2.1
+
+### Desarrollo
+
+El objetivo de est actividad es utilizar una imagen en formato BMP y convertirla a escala de grises. La siguiente imagen es la imagen original de un gatito:
+
+![image](https://user-images.githubusercontent.com/39963559/203199645-24277123-65de-4e38-8afa-b76e2e2c62ca.png)
+
+### Resultados
+
+Para esta actividad se compiló el mismo código utilizado en mi laptop y el mismo número de threads. En este caso no sé por qué con más de 1 thread me distorsiona toda la imagen, así que se lo dejé con 1 y funcionó normal; el resultao muestra al gatito en escala de grises con un poco de movimiento en la imagen.
+
+![image](https://user-images.githubusercontent.com/39963559/203200783-af5b5f7e-6920-4c75-9960-942e4a5aff5f.png)
+
+En la siguiente imagen se muestra la ejecución del código compilado en donde podemos observar que se hizo en 0.011473 segundos.
+
+![image](https://user-images.githubusercontent.com/39963559/203200242-c0e507e5-bed5-4c61-9196-bb5bc7a0dc78.png)
+
+### Conclusiones
+
+La librería OpenMP nos ofrece muchas funcionalidades para poder realizar un mejor manejo de memoria, si se sabe lee bien la documentación podemos darnos cuenta que podemos optimizar nuestro código para realizar mejores ejecuciones de código. También, el saber utilizar los apuntadores es muy importante ya que si no se hace un buen uso de ellos, podemos realizar un mal manejo de memoria y hacer que a nuestra imagen le falten datos o estos se encuentren en desorden.
+
+## Actividad 2.2
+
+### Desarrollo
+
+Para esta segunda actividad se compiló y ejecutó el mismo código utilizando `gcc -fopenmp FILE_NAME`. En la primera imagen observamos las ejecuciones de las imágenes que **NO** están invertidas.
+
+![image](https://user-images.githubusercontent.com/39963559/203209562-b4bd10e7-48fc-4edf-8bdd-e28a5216abcf.png)
+
+En la segunda imagen observamos el resto que **SÍ** se invierten, además se muestra cómo nos movemos a la carpeta de resultados llamada "img2" y las imágenes que se acaban de crear.
+
+![image](https://user-images.githubusercontent.com/39963559/203209592-0b142e7b-797b-4db1-b6fc-907870368cfe.png)
+
+Aquí muestro una tabla comparando tiempos de ejecución de mi laptop contra mi máquina virtual.
+
+Imagen | Mi lap | VM
+-- | -- | --
+(1) | 0.183000 s | 0.055661 s
+(2) | 0.182000 s| 0.055700 s
+(3) | 0.198000 s | 0.055648 s
+(4) | 0.192000 s | 0.055864 s
+(5) | 0.177000 s | 0.055872 s
+(6) | 0.187000 s | 0.057243 s
+(7) | 0.212000 s | 0.055696 s
+(8) | 0.211000 s | 0.055809 s
+(9) | 0.223000 s | 0.055782 s
+(10) | 0.177000 s | 0.055964 s
+(11) | 0.188000 s | 0.055837 s
+(12) | 0.186000 s | 0.055751 s
+(13) | 0.185000 s | 0.055758 s
+(14) | 0.151000 s | 0.055734 s
+(15) | 0.151000 s | 0.056755 s
+(16) | 0.127000 s | 0.055721 s
+(17) | 0.124000 s | 0.055861 s
+(18) | 0.112000 s | 0.055794 s
+(19) | 0.110000 s | 0.055748 s
+(20) | 0.101200 s | 0.055783 s
+
+Como podemos observar, la máquina virtual una vez más sobrepasó a mi laptop con sus tiempos ridículamente rápidos. Realizó cada procesamiento de imagen en más del doble de velocidad de lo que lo hizo mi laptop. Siempre se mantuvo en el rango de 0.05 segundos
+
+![image](https://user-images.githubusercontent.com/39963559/203214549-b03106ca-1dcd-4b47-8395-ea723c66a054.png)
+
+### Resultados
+
+![act_2_2_gif](https://user-images.githubusercontent.com/39963559/197284724-6300e99e-e2bd-4445-8589-7df1dcb661a2.gif)
+
+### Conclusiones
+Haciendo uso de la librería OpenMP podemos utilizar mucha de la utilería que nos ofrece para optimizar procesos con paralelismo y concurrencia. También, el saber utilizar los apuntadores es muy importante ya que si no se hace un buen uso de ellos, podemos realizar un mal manejo de memoria. La optimización, filtros y calidad de una imagen manipulada depende mucho del manejo que hagamos de los píxeles y sus respectivos valores R, G y B.
